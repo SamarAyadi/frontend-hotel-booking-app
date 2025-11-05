@@ -5,3 +5,6 @@ export function cn(...inputs) {
   return twMerge(clsx(inputs));
 }
 
+export function getAssetPath(name){
+  return `/assets/${name}`
+}
