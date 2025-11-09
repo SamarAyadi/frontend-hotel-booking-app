@@ -30,7 +30,7 @@ const Header = () => {
       </div>
       <div className="container flex gap-1">
         {SERVICE_LIST.map(item => (
-          <Button className={`bg-transparent shadow-none font-normal rounded-full hover:bg-white/10 cursor-pointer flex items-center justify-between gap-2 px-2 h-11 ${item.active && "border border-white bg-white/10"}`}>
+          <Button key={item.id} className={`bg-transparent shadow-none font-normal rounded-full hover:bg-white/10 cursor-pointer flex items-center justify-between gap-2 px-2 h-11 ${item.active && "border border-white bg-white/10"}`}>
            <Icon icon={item.icon} />
             {item.title}
           </Button>
